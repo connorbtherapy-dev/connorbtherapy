@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en-CA" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connor B. Therapy | Registered Psychotherapist (RP) in Ontario</title>
+  <meta name="description" content="Connor B., MA, RP — Registered Psychotherapist offering evidence-based individual therapy in Toronto and virtually across Ontario. Specializing in ACT, EMDR, CBT, CBT-I, trauma, anxiety, and burnout." />
+
+  <!-- Google Fonts: Lora (Warm Editorial Serif) & Inter (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Theme Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+          },
+          colors: {
+            cream: {
+              50: '#FAF9F6',
+              100: '#F3F5F8',
+              200: '#E5E9F0',
+              300: '#CBD5E1',
+            },
+            navy: {
+              50: '#F0F4F8',
+              100: '#DCE6F1',
+              200: '#BCCEE3',
+              300: '#92B0D1',
+              500: '#2B5282',
+              600: '#1E3A5F',
+              700: '#162B49',
+              800: '#102037',
+              900: '#0A1525',
+            },
+            slateink: {
+              600: '#475569',
+              700: '#334155',
+              800: '#1E293B',
+              900: '#0F172A',
+            },
+            terracotta: {
+              100: '#F8EFEA',
+              500: '#B87456',
+              600: '#9E5E43',
+            }
+          },
+          boxShadow: {
+            'soft': '0 4px 20px -2px rgba(15, 23, 42, 0.05)',
+            'card': '0 10px 30px -5px rgba(15, 23, 42, 0.07)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #1E293B;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+    .bg-subtle-dots {
+      background-image: radial-gradient(rgba(30, 58, 95, 0.045) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s ease-out;
+    }
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-icon {
+      transition: transform 0.25s ease;
+    }
+    .faq-item[data-open="true"] .faq-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-navy-200 selection:text-navy-900">
+
+  <!-- Top Ontario Jurisdiction & Status Bar -->
+  <div class="bg-navy-800 text-cream-100 text-xs py-2 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+      <p class="tracking-wide">
+        Individual Psychotherapy &bull; Virtually Across <span class="font-medium text-white">Ontario</span> &amp; In-Person in <span class="font-medium text-white">Toronto</span>
+      </p>
+      <p class="text-navy-200">
+        CRPO Registered Psychotherapist (RP) &bull; PHIPA Compliant
+      </p>
+    </div>
+  </div>
+
+  <!-- 1. Sticky Header Navigation -->
+  <header id="navbar" class="sticky top-0 z-50 bg-cream-50/95 backdrop-blur-md border-b border-cream-200 transition-shadow duration-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Practice Brand -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-600 rounded-xl p-1">
+          <div class="w-10 h-10 rounded-full bg-navy-600 text-cream-50 flex items-center justify-center shadow-sm group-hover:bg-navy-700 transition-colors">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5" />
+            </svg>
+          </div>
+          <div>
+            <span class="block font-serif text-lg sm:text-xl font-semibold text-slateink-900 tracking-tight leading-none">
+              Connor B. Therapy
+            </span>
+            <span class="block text-xs text-slateink-600 mt-1 tracking-wide">
+              Connor B., MA, RP
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-7" aria-label="Main Navigation">
+          <a href="#about" class="text-sm font-medium text-slateink-700 hover:text-navy-600 transition-colors py-2">About</a>
+          <a href="#approach" class="text-sm font-medium text-slateink-700 hover:text-navy-600 transition-colors py-2">Approach</a>
+          <a href="#services" class="text-sm font-medium text-slateink-700 hover:text-navy-600 transition-colors py-2">Services</a>
+          <a href="#fees" class="text-sm font-medium text-slateink-700 hover:text-navy-600 transition-colors py-2">Fees</a>
+          <a href="#contact" class="text-sm font-medium text-slateink-700 hover:text-navy-600 transition-colors py-2">Contact</a>
+        </nav>
+
+        <!-- Book Consultation Button & Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-cream-50 bg-navy-600 hover:bg-navy-700 rounded-xl shadow-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-navy-600">
+            Book Consultation
+          </a>
+          
+          <button id="mobile-menu-btn" type="button" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slateink-700 hover:text-navy-600 hover:bg-cream-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-600" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg id="icon-menu" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream-50 border-t border-cream-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slateink-800 hover:bg-cream-100 hover:text-navy-600">About</a>
+      <a href="#approach" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slateink-800 hover:bg-cream-100 hover:text-navy-600">Approach</a>
+      <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slateink-800 hover:bg-cream-100 hover:text-navy-600">Services</a>
+      <a href="#fees" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slateink-800 hover:bg-cream-100 hover:text-navy-600">Fees</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slateink-800 hover:bg-cream-100 hover:text-navy-600">Contact</a>
+      <div class="pt-2">
+        <a href="#contact" class="mobile-nav-link block w-full text-center px-4 py-3.5 rounded-xl text-base font-medium text-cream-50 bg-navy-600 hover:bg-navy-700 shadow-sm">
+          Book Consultation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section class="relative overflow-hidden bg-subtle-dots pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-cream-200">
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-navy-100/70 blur-3xl"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-cream-200/80 blur-3xl"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <!-- Location & Credential Badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-50 border border-navy-200 text-navy-700 text-xs sm:text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-navy-600"></span>
+            <span>Individual Psychotherapy &bull; Toronto &amp; Virtual Across Ontario</span>
+          </div>
+
+          <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.2rem] font-medium text-slateink-900 leading-[1.18] tracking-tight mb-6">
+            Steady, evidence-based therapy for anxiety, trauma, burnout, and life’s transitions.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slateink-600 leading-relaxed mb-8 max-w-2xl">
+            Welcome. I’m Connor, a Registered Psychotherapist (MA, RP) offering a calm, collaborative space for adults in Toronto and across Ontario. Together, we draw on practical, evidence-based frameworks to ease persistent stress, process difficult experiences, and help you move forward with clarity.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="#contact" class="inline-flex items-center justify-center px-6 py-3.5 text-base font-medium text-cream-50 bg-navy-600 hover:bg-navy-700 rounded-xl shadow-soft transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-navy-600">
+              Book a Free 15-Min Consultation
+              <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="#approach" class="inline-flex items-center justify-center px-6 py-3.5 text-base font-medium text-slateink-800 bg-cream-50 hover:bg-cream-100 border border-cream-300 rounded-xl transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-navy-600">
+              Explore My Approach
+            </a>
+          </div>
+
+          <!-- Trust & Credentials Micro-Bar -->
+          <div class="mt-10 pt-8 border-t border-cream-200 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm text-slateink-600">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-5 h-5 text-navy-600 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              <span>CRPO Registered Psychotherapist</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-5 h-5 text-navy-600 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+              </svg>
+              <span>PHIPA-Compliant Privacy</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-5 h-5 text-navy-600 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span>Free 15-Minute Intro Call</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="py-20 sm:py-24 bg-cream-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+          
+          <!-- Professional Headshot Placeholder Frame -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl bg-cream-100 border border-cream-200 p-6 sm:p-8 shadow-card">
+              <div class="aspect-[4/5] w-full rounded-xl bg-gradient-to-br from-navy-50 via-cream-50 to-navy-100 border border-navy-200/80 flex flex-col items-center justify-center p-6 text-center">
+                <!-- Architectural & Compass Line Art SVG -->
+                <svg class="w-40 h-40 text-navy-600 mb-5" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="100" cy="100" r="82" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.4"/>
+                  <circle cx="100" cy="100" r="64" fill="#DCE6F1" opacity="0.55"/>
+                  <path d="M62 152V96C62 75.0132 79.0132 58 100 58C120.987 58 138 75.0132 138 96V152" stroke="#1E3A5F" stroke-width="1.75" stroke-linecap="round"/>
+                  <line x1="54" y1="152" x2="146" y2="152" stroke="#162B49" stroke-width="1.75" stroke-linecap="round"/>
+                  <circle cx="100" cy="102" r="22" stroke="#162B49" stroke-width="1.5" fill="#FAF9F6"/>
+                  <path d="M100 72V132M70 102H130" stroke="#2B5282" stroke-width="1.25" stroke-linecap="round"/>
+                  <polygon points="100,86 105,102 100,118 95,102" fill="#1E3A5F"/>
+                </svg>
+
+                <span class="text-xs uppercase tracking-widest text-navy-700 font-semibold">Connor B., MA, RP</span>
+                <span class="text-xs text-slateink-600 mt-1.5 max-w-[220px] leading-relaxed">
+                  Headshot Frame &mdash; Replace with portrait photo in <code class="text-[11px] bg-cream-50 px-1.5 py-0.5 rounded border border-cream-300">index.html</code>
+                </span>
+              </div>
+
+              <!-- CRPO & PHIPA Compliance Callouts -->
+              <div class="mt-5 pt-4 border-t border-cream-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slateink-700">
+                <div>
+                  <span class="font-semibold text-slateink-900 block">Credentials</span>
+                  <span>Master of Arts (MA) &bull; RP</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-navy-50 border border-navy-200 text-navy-700 font-medium">
+                    CRPO Registered
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-navy-50 border border-navy-200 text-navy-700 font-medium">
+                    PHIPA Compliant
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Practitioner Bio -->
+          <div class="lg:col-span-7">
+            <span class="text-xs font-semibold uppercase tracking-widest text-navy-600 block mb-2">About Connor</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-slateink-900 tracking-tight mb-6">
+              A grounded, collaborative space built on clinical depth and genuine respect.
+            </h2>
+            
+            <div class="space-y-4 text-slateink-700 leading-relaxed text-base">
+              <p>
+                People often reach out for therapy when the strategies that once helped them get through—pushing past exhaustion, staying constantly on guard, or carrying heavy responsibilities alone—start taking a toll on their health, sleep, and relationships.
+              </p>
+              <p>
+                I am a Registered Psychotherapist (RP) in good standing with the College of Registered Psychotherapists of Ontario (CRPO), holding a Master of Arts (MA). My clinical background includes experience across hospital outpatient settings, community mental health, and specialized work supporting first responders and healthcare professionals.
+              </p>
+              <p>
+                My approach is transparent, steady, and non-judgmental. Rather than offering one-size-fits-all advice, we work collaboratively—combining structured, evidence-based modalities with a paced, relational environment where you can explore what matters most at a rhythm that feels safe.
+              </p>
+            </div>
+
+            <!-- Regulatory & Practice Callout Cards -->
+            <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-cream-100 border border-cream-200">
+                <h3 class="font-serif font-semibold text-slateink-900 text-base mb-1">CRPO Regulation</h3>
+                <p class="text-sm text-slateink-600">Practicing under the standards of the College of Registered Psychotherapists of Ontario for adults across the province.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream-100 border border-cream-200">
+                <h3 class="font-serif font-semibold text-slateink-900 text-base mb-1">PHIPA Privacy Protection</h3>
+                <p class="text-sm text-slateink-600">All clinical records and virtual sessions are safeguarded using encrypted, PHIPA-compliant Canadian platforms.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Therapeutic Approach Section (4 Cards with Circular Dark-Blue SVG Line Icons) -->
+    <section id="approach" class="py-20 sm:py-24 bg-cream-100 border-y border-cream-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-14">
+          <span class="text-xs font-semibold uppercase tracking-widest text-navy-600 block mb-2">Therapeutic Approach</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-slateink-900 tracking-tight mb-4">
+            Evidence-based frameworks tailored to your goals and nervous system.
+          </h2>
+          <p class="text-base text-slateink-600 leading-relaxed">
+            Effective therapy balances practical tools with deeper reflection. I integrate four core approaches so our sessions adapt to what you need most.
+          </p>
+        </div>
+
+        <!-- 4 Approach Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Card 1: Acceptance and Commitment Therapy (ACT) -->
+          <article class="bg-cream-50 rounded-2xl p-7 sm:p-8 border border-cream-200 shadow-soft hover:border-navy-300 transition-all duration-200">
+            <div class="w-12 h-12 rounded-full bg-navy-50 border border-navy-200 text-navy-600 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                <circle cx="12" cy="12" r="9" />
+                <polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">
+              Acceptance and Commitment Therapy (ACT)
+            </h3>
+            <p class="text-sm sm:text-base text-slateink-600 leading-relaxed">
+              Builds psychological flexibility—helping you step back from tangled, self-critical thoughts, make room for difficult emotions without being overwhelmed by them, and take grounded action aligned with your core values.
+            </p>
+          </article>
+
+          <!-- Card 2: Eye Movement Desensitization and Reprocessing (EMDR) -->
+          <article class="bg-cream-50 rounded-2xl p-7 sm:p-8 border border-cream-200 shadow-soft hover:border-navy-300 transition-all duration-200">
+            <div class="w-12 h-12 rounded-full bg-navy-50 border border-navy-200 text-navy-600 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">
+              Eye Movement Desensitization and Reprocessing (EMDR)
+            </h3>
+            <p class="text-sm sm:text-base text-slateink-600 leading-relaxed">
+              An extensively researched therapy that helps the brain process unresolved traumatic memories so past experiences no longer feel like they are happening in the present—without needing to recount every detail aloud.
+            </p>
+          </article>
+
+          <!-- Card 3: Cognitive Behavioral Therapy (CBT & CBT-I) -->
+          <article class="bg-cream-50 rounded-2xl p-7 sm:p-8 border border-cream-200 shadow-soft hover:border-navy-300 transition-all duration-200">
+            <div class="w-12 h-12 rounded-full bg-navy-50 border border-navy-200 text-navy-600 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">
+              Cognitive Behavioral Therapy (CBT &amp; CBT-I)
+            </h3>
+            <p class="text-sm sm:text-base text-slateink-600 leading-relaxed">
+              Practical, structured strategies for interrupting worry loops and unhelpful thinking patterns—including specialized CBT-I (Cognitive Behavioral Therapy for Insomnia) to reset disrupted sleep cycles and restore consistent rest.
+            </p>
+          </article>
+
+          <!-- Card 4: Trauma-Informed & Relational Care -->
+          <article class="bg-cream-50 rounded-2xl p-7 sm:p-8 border border-cream-200 shadow-soft hover:border-navy-300 transition-all duration-200">
+            <div class="w-12 h-12 rounded-full bg-navy-50 border border-navy-200 text-navy-600 flex items-center justify-center mb-5" aria-hidden="true">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">
+              Trauma-Informed &amp; Relational Care
+            </h3>
+            <p class="text-sm sm:text-base text-slateink-600 leading-relaxed">
+              Grounded in safety, collaboration, and respect for your pacing. We pay close attention to nervous system regulation and the therapeutic relationship itself so you feel heard, respected, and in control of the process.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Areas of Focus / Services Section -->
+    <section id="services" class="py-20 sm:py-24 bg-cream-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-14">
+          <span class="text-xs font-semibold uppercase tracking-widest text-navy-600 block mb-2">Areas of Focus</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-slateink-900 tracking-tight mb-4">
+            Focused support for what you are navigating.
+          </h2>
+          <p class="text-base text-slateink-600 leading-relaxed">
+            Individual sessions are available virtually across Ontario and in-person in Toronto, tailored to the specific challenges bringing you to therapy.
+          </p>
+        </div>
+
+        <!-- 4 Core Services Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Service 1: Anxiety & Overwhelm -->
+          <article class="bg-cream-100/75 rounded-2xl p-7 sm:p-8 border border-cream-200 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-full bg-navy-600 text-cream-50 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">Anxiety &amp; Overwhelm</h3>
+              <p class="text-sm sm:text-base text-slateink-600 leading-relaxed">
+                Chronic worry, racing thoughts, perfectionism, and difficulty shutting off at the end of the day can leave you constantly on edge. Together, we build practical grounding skills, improve sleep through CBT-I when needed, and reduce the daily grip of anxiety.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200 text-xs font-medium text-navy-600">
+              ACT, CBT &amp; Sleep Restoration (CBT-I)
+            </div>
+          </article>
+
+          <!-- Service 2: Trauma & PTSD -->
+          <article class="bg-cream-100/75 rounded-2xl p-7 sm:p-8 border border-cream-200 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-full bg-navy-600 text-cream-50 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">Trauma &amp; PTSD</h3>
+              <p class="text-sm sm:text-base text-slateink-600 leading-relaxed">
+                Whether stemming from a single distressing event or cumulative relational trauma, unprocessed experiences can keep your nervous system locked in survival mode. Using EMDR and trauma-informed stabilization, we process past pain safely at your pace.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200 text-xs font-medium text-navy-600">
+              EMDR Therapy &amp; Nervous System Stabilization
+            </div>
+          </article>
+
+          <!-- Service 3: Burnout & High-Stress Careers -->
+          <article class="bg-cream-100/75 rounded-2xl p-7 sm:p-8 border border-cream-200 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-full bg-navy-600 text-cream-50 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">Burnout &amp; High-Stress Careers</h3>
+              <p class="text-sm sm:text-base text-slateink-600 leading-relaxed">
+                Dedicated, culturally informed support for first responders, healthcare workers, and professionals in demanding roles. We address operational stress injuries, critical incident exposure, moral injury, shift-work fatigue, and sustainable recovery from burnout.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200 text-xs font-medium text-navy-600">
+              First Responders, Healthcare &amp; Workplace Stress
+            </div>
+          </article>
+
+          <!-- Service 4: Life Transitions & Relationship Challenges -->
+          <article class="bg-cream-100/75 rounded-2xl p-7 sm:p-8 border border-cream-200 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-full bg-navy-600 text-cream-50 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">Life Transitions &amp; Relationship Challenges</h3>
+              <p class="text-sm sm:text-base text-slateink-600 leading-relaxed">
+                Major shifts—career changes, grief, relationship strain, boundary difficulties, or re-evaluating habits and coping patterns—can leave you feeling unmoored. We clarify your values and build healthier ways of relating to yourself and others.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200 text-xs font-medium text-navy-600">
+              Values Clarity, Boundaries &amp; Relational Growth
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Fees & Insurance Section -->
+    <section id="fees" class="py-20 sm:py-24 bg-cream-100 border-y border-cream-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-semibold uppercase tracking-widest text-navy-600 block mb-2">Fees &amp; Insurance</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-slateink-900 tracking-tight mb-4">
+            Clear rates and Ontario insurance coverage.
+          </h2>
+          <p class="text-base text-slateink-600 leading-relaxed">
+            Transparent session fees and straightforward receipts for extended health insurance reimbursement.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          
+          <!-- Card 1: Introductory Consultation (Free) -->
+          <div class="bg-cream-50 rounded-2xl p-7 border border-cream-200 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-navy-700 bg-navy-50 border border-navy-200 px-3 py-1 rounded-full">First Step</span>
+                <span class="text-sm text-slateink-600">15 Minutes</span>
+              </div>
+              <h3 class="font-serif text-2xl font-medium text-slateink-900 mb-2">Introductory Consultation</h3>
+              <div class="flex items-baseline gap-2 my-4">
+                <span class="font-serif text-3xl font-semibold text-navy-600">Free</span>
+                <span class="text-sm text-slateink-600">&bull; Phone or Video Call</span>
+              </div>
+              <p class="text-sm text-slateink-600 leading-relaxed">
+                A brief, no-obligation 15-minute phone or video call to discuss what brings you to therapy, ask questions about my approach, and see if we feel like a good fit.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200">
+              <a href="#contact" class="block w-full text-center py-2.5 px-4 rounded-xl bg-cream-100 hover:bg-cream-200 text-slateink-900 text-sm font-medium transition-colors">
+                Book Free Intro Call
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2: Individual Psychotherapy Session ($150 CAD / 50 min) -->
+          <div class="bg-cream-50 rounded-2xl p-7 border-2 border-navy-600 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-cream-50 bg-navy-600 px-3 py-1 rounded-full">Standard Session</span>
+                <span class="text-sm text-slateink-600">50 Minutes</span>
+              </div>
+              <h3 class="font-serif text-2xl font-medium text-slateink-900 mb-2">Individual Psychotherapy Session</h3>
+              <div class="flex items-baseline gap-1.5 my-4">
+                <span class="font-serif text-3xl font-semibold text-slateink-900">$150 CAD</span>
+                <span class="text-sm text-slateink-600">/ 50-minute session</span>
+              </div>
+              <p class="text-sm text-slateink-600 leading-relaxed">
+                50-minute individual psychotherapy session (virtually across Ontario or in-person in Toronto), plus 10 minutes of clinical documentation. Psychotherapy services in Ontario are HST-exempt.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200">
+              <a href="#contact" class="block w-full text-center py-2.5 px-4 rounded-xl bg-navy-600 hover:bg-navy-700 text-cream-50 text-sm font-medium transition-colors">
+                Inquire About Availability
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3: Extended Health Insurance Coverage Note -->
+          <div class="bg-cream-50 rounded-2xl p-7 border border-cream-200 shadow-soft flex flex-col justify-between space-y-5">
+            <div>
+              <div class="w-11 h-11 rounded-full bg-navy-50 border border-navy-200 text-navy-600 flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl font-medium text-slateink-900 mb-3">
+                Extended Health Insurance Coverage
+              </h3>
+              <p class="text-sm text-slateink-600 leading-relaxed">
+                Most Ontario extended health insurance plans (including Sun Life, Manulife, Canada Life, Green Shield, and Blue Cross) cover services provided by a <strong>Registered Psychotherapist (RP)</strong>.
+              </p>
+              <p class="text-sm text-slateink-600 leading-relaxed mt-3">
+                Official receipts with my CRPO registration number are issued after each session for insurance reimbursement or medical expense tax claims. Please check your policy to confirm your specific coverage details.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-cream-200 text-xs text-slateink-600">
+              24-hour notice required for cancellations or rescheduling.
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Compact FAQ Accordion -->
+        <div class="mt-14 max-w-3xl mx-auto">
+          <h3 class="font-serif text-2xl font-medium text-slateink-900 text-center mb-6">Common Questions</h3>
+          <div class="space-y-3" id="faq-container">
+            <div class="faq-item bg-cream-50 border border-cream-200 rounded-xl overflow-hidden" data-open="false">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-navy-600" aria-expanded="false">
+                <span class="font-serif text-base font-medium text-slateink-900">How do virtual sessions work across Ontario?</span>
+                <span class="faq-icon w-7 h-7 rounded-full bg-navy-50 text-navy-600 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner px-5 pb-5 text-sm text-slateink-600 leading-relaxed border-t border-cream-200/70 pt-3">
+                  Virtual sessions are hosted on an encrypted, PHIPA-compliant video platform that works directly in your browser on a computer, tablet, or smartphone. You must be physically located in Ontario at the time of your appointment.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item bg-cream-50 border border-cream-200 rounded-xl overflow-hidden" data-open="false">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-navy-600" aria-expanded="false">
+                <span class="font-serif text-base font-medium text-slateink-900">Do I need a doctor’s referral to book an appointment?</span>
+                <span class="faq-icon w-7 h-7 rounded-full bg-navy-50 text-navy-600 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner px-5 pb-5 text-sm text-slateink-600 leading-relaxed border-t border-cream-200/70 pt-3">
+                  No medical referral is needed to begin therapy. However, a small number of extended health benefit plans ask for a physician’s note for reimbursement—it is always helpful to verify your specific plan requirements.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact & Booking Inquiry Section -->
+    <section id="contact" class="py-20 sm:py-24 bg-cream-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          <!-- Left Column: Direct Email & Practice Location -->
+          <div class="lg:col-span-5 space-y-8">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-navy-600 block mb-2">Contact</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-medium text-slateink-900 tracking-tight mb-4">
+                Request a consultation
+              </h2>
+              <p class="text-base text-slateink-600 leading-relaxed">
+                Reach out using the inquiry form or email directly to schedule your free 15-minute phone or video consultation. Responses are typically sent within 1–2 business days.
+              </p>
+            </div>
+
+            <div class="space-y-5">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-navy-50 border border-navy-200 text-navy-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="block text-xs font-semibold uppercase tracking-wider text-slateink-600">Direct Email</span>
+                  <div class="flex flex-wrap items-center gap-2 mt-1">
+                    <a href="mailto:connorbtherapy@gmail.com" class="text-base font-medium text-navy-600 hover:text-navy-700 underline underline-offset-4">
+                      connorbtherapy@gmail.com
+                    </a>
+                    <button type="button" id="copy-email-btn" class="text-xs px-2.5 py-1 rounded-lg bg-cream-100 hover:bg-cream-200 border border-cream-300 text-slateink-800 transition-colors">
+                      Copy
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-navy-50 border border-navy-200 text-navy-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="block text-xs font-semibold uppercase tracking-wider text-slateink-600">Location</span>
+                  <p class="text-base font-medium text-slateink-900 mt-1">Toronto In-Person &amp; Ontario-Wide Virtual</p>
+                  <p class="text-xs text-slateink-600 mt-0.5">Available to residents physically located in Ontario.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Clean Contact Form with Mailto Fallback -->
+          <div class="lg:col-span-7">
+            <div class="bg-cream-100/80 rounded-2xl p-7 sm:p-9 border border-cream-200 shadow-card">
+              
+              <div class="mb-6 p-3.5 rounded-xl bg-navy-50 border border-navy-200 flex items-start gap-3 text-xs text-navy-900">
+                <svg class="w-4 h-4 text-navy-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+                <p class="leading-relaxed">
+                  <strong>Privacy Reminder:</strong> Standard email and web forms are not encrypted for sensitive clinical details. Please keep your message brief and focused on scheduling—we can discuss personal history during our consultation.
+                </p>
+              </div>
+
+              <form id="consultation-form" class="space-y-5" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="full-name" class="block text-sm font-medium text-slateink-800 mb-1.5">
+                      Full Name <span class="text-terracotta-600">*</span>
+                    </label>
+                    <input type="text" id="full-name" name="name" required placeholder="Alex Taylor"
+                      class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-slateink-900 placeholder-slateink-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-navy-600 focus:border-navy-600" />
+                  </div>
+
+                  <div>
+                    <label for="email" class="block text-sm font-medium text-slateink-800 mb-1.5">
+                      Email Address <span class="text-terracotta-600">*</span>
+                    </label>
+                    <input type="email" id="email" name="email" required placeholder="alex@example.ca"
+                      class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-slateink-900 placeholder-slateink-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-navy-600 focus:border-navy-600" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="phone" class="block text-sm font-medium text-slateink-800 mb-1.5">
+                      Phone Number <span class="text-slateink-600 font-normal">(Optional)</span>
+                    </label>
+                    <input type="tel" id="phone" name="phone" placeholder="(416) 555-0199"
+                      class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-slateink-900 placeholder-slateink-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-navy-600 focus:border-navy-600" />
+                  </div>
+
+                  <div>
+                    <label for="session-format" class="block text-sm font-medium text-slateink-800 mb-1.5">
+                      Preferred Format
+                    </label>
+                    <select id="session-format" name="format"
+                      class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-slateink-900 text-sm focus:outline-none focus:ring-2 focus:ring-navy-600 focus:border-navy-600">
+                      <option value="Virtual (Video across Ontario)">Virtual (Video across Ontario)</option>
+                      <option value="In-Person (Toronto)">In-Person (Toronto)</option>
+                      <option value="Open to Either">Open to Either</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="focus-area" class="block text-sm font-medium text-slateink-800 mb-1.5">
+                    Area of Focus
+                  </label>
+                  <select id="focus-area" name="focus"
+                    class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-slateink-900 text-sm focus:outline-none focus:ring-2 focus:ring-navy-600 focus:border-navy-600">
+                    <option value="Free 15-Min Consultation">Free 15-Minute Consultation</option>
+                    <option value="Anxiety & Overwhelm">Anxiety &amp; Overwhelm</option>
+                    <option value="Trauma & PTSD (EMDR)">Trauma &amp; PTSD (EMDR)</option>
+                    <option value="Burnout & High-Stress Careers">Burnout &amp; High-Stress Careers</option>
+                    <option value="Insomnia & Sleep (CBT-I)">Insomnia &amp; Sleep (CBT-I)</option>
+                    <option value="Life Transitions & Relationships">Life Transitions &amp; Relationship Challenges</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-sm font-medium text-slateink-800 mb-1.5">
+                    Message &amp; General Availability <span class="text-terracotta-600">*</span>
+                  </label>
+                  <textarea id="message" name="message" rows="4" required
+                    placeholder="Share preferred days/times for a brief 15-minute phone or video call..."
+                    class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-slateink-900 placeholder-slateink-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-navy-600 focus:border-navy-600"></textarea>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <input id="ontario-confirm" name="ontario_confirm" type="checkbox" required
+                    class="mt-1 h-4 w-4 rounded border-cream-300 text-navy-600 focus:ring-navy-600" />
+                  <label for="ontario-confirm" class="text-xs sm:text-sm text-slateink-700 leading-snug">
+                    I confirm that I am 18+ and reside in Ontario, Canada, and understand this form is for scheduling inquiries only.
+                  </label>
+                </div>
+
+                <!-- Feedback Message Box -->
+                <div id="form-feedback" class="hidden rounded-xl p-4 text-sm" role="status" aria-live="polite"></div>
+
+                <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <button type="submit"
+                    class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-sm font-medium text-cream-50 bg-navy-600 hover:bg-navy-700 rounded-xl shadow-soft transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-navy-600">
+                    Send Inquiry
+                  </button>
+                  <span class="text-xs text-slateink-600">
+                    Or email <a href="mailto:connorbtherapy@gmail.com" class="underline text-navy-600 font-medium">connorbtherapy@gmail.com</a>
+                  </span>
+                </div>
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer with CRPO/PHIPA Notice, Ontario Crisis Lines & Copyright -->
+  <footer class="bg-navy-900 text-cream-200 py-14 border-t border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Ontario Crisis Support Banner -->
+      <div class="rounded-2xl bg-navy-800/90 border border-navy-700 p-5 sm:p-6 mb-10">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="max-w-2xl">
+            <h3 class="text-sm font-semibold text-white mb-1">Ontario Crisis &amp; Immediate Support Resources</h3>
+            <p class="text-xs sm:text-sm text-navy-200 leading-relaxed">
+              Connor B. Therapy does not provide emergency or crisis services. If you are in immediate distress or crisis, please reach out to free, confidential 24/7 support:
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 text-xs sm:text-sm shrink-0">
+            <div class="px-3.5 py-2.5 rounded-xl bg-navy-900/90 border border-navy-700 text-cream-50">
+              <span class="block text-[11px] uppercase tracking-wider text-navy-300">9-8-8 Suicide Crisis Helpline</span>
+              <span class="font-semibold">Call or Text 9-8-8</span>
+            </div>
+            <div class="px-3.5 py-2.5 rounded-xl bg-navy-900/90 border border-navy-700 text-cream-50">
+              <span class="block text-[11px] uppercase tracking-wider text-navy-300">ConnexOntario</span>
+              <span class="font-semibold">1-866-531-2600</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-navy-800">
+        
+        <!-- Practice Identity & CRPO/PHIPA Notice -->
+        <div class="md:col-span-7 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-navy-700 text-cream-50 flex items-center justify-center">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5" />
+              </svg>
+            </div>
+            <div>
+              <span class="block font-serif text-lg font-medium text-white">Connor B. Therapy</span>
+              <span class="block text-xs text-navy-300">Connor B., MA, Registered Psychotherapist (RP)</span>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-navy-200 max-w-xl leading-relaxed">
+            Registered in good standing with the <strong>College of Registered Psychotherapists of Ontario (CRPO)</strong>. Personal health information is protected in accordance with Ontario’s <em>Personal Health Information Protection Act (PHIPA)</em>.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-2">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-3">Navigation</h3>
+          <ul class="space-y-2 text-sm text-navy-200">
+            <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+            <li><a href="#approach" class="hover:text-white transition-colors">Approach</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="#fees" class="hover:text-white transition-colors">Fees</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact -->
+        <div class="md:col-span-3">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-3">Connect</h3>
+          <ul class="space-y-2 text-sm text-navy-200">
+            <li>Toronto &amp; Ontario Virtual</li>
+            <li><a href="mailto:connorbtherapy@gmail.com" class="hover:text-white underline underline-offset-4">connorbtherapy@gmail.com</a></li>
+            <li>connorbtherapy.com</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-navy-300">
+        <p>&copy; <span id="current-year"></span> Connor B. Therapy. All rights reserved.</p>
+        <p>Ontario, Canada &bull; Individual Psychotherapy Services</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Dynamic Copyright Year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Mobile Menu Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconMenu = document.getElementById('icon-menu');
+      const iconClose = document.getElementById('icon-close');
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          const isOpen = !mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          iconMenu.classList.toggle('hidden');
+          iconClose.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            iconMenu.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Sticky Header Scroll Elevation
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 12) {
+          navbar.classList.add('shadow-soft');
+        } else {
+          navbar.classList.remove('shadow-soft');
+        }
+      }, { passive: true });
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-item').forEach((item) => {
+        const trigger = item.querySelector('.faq-trigger');
+        if (trigger) {
+          trigger.addEventListener('click', () => {
+            const isOpen = item.getAttribute('data-open') === 'true';
+            item.setAttribute('data-open', String(!isOpen));
+            trigger.setAttribute('aria-expanded', String(!isOpen));
+          });
+        }
+      });
+
+      // Copy Email to Clipboard
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener('click', () => {
+          const tempInput = document.createElement('input');
+          tempInput.value = 'connorbtherapy@gmail.com';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          try {
+            document.execCommand('copy');
+            copyEmailBtn.textContent = 'Copied!';
+            copyEmailBtn.classList.add('bg-navy-600', 'text-white', 'border-navy-600');
+            setTimeout(() => {
+              copyEmailBtn.textContent = 'Copy';
+              copyEmailBtn.classList.remove('bg-navy-600', 'text-white', 'border-navy-600');
+            }, 2200);
+          } catch (err) {
+            copyEmailBtn.textContent = 'Copy Failed';
+          }
+          document.body.removeChild(tempInput);
+        });
+      }
+
+      // Consultation Inquiry Form with Mailto Fallback
+      const form = document.getElementById('consultation-form');
+      const feedbackBox = document.getElementById('form-feedback');
+
+      function showFeedback(message, isError = false) {
+        feedbackBox.classList.remove(
+          'hidden',
+          'bg-navy-50',
+          'text-navy-900',
+          'border-navy-300',
+          'bg-terracotta-100',
+          'text-terracotta-600',
+          'border-terracotta-500/40'
+        );
+        feedbackBox.classList.add('border');
+        if (isError) {
+          feedbackBox.classList.add('bg-terracotta-100', 'text-terracotta-600', 'border-terracotta-500/40');
+        } else {
+          feedbackBox.classList.add('bg-navy-50', 'text-navy-900', 'border-navy-300');
+        }
+        feedbackBox.innerHTML = message;
+      }
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('full-name').value.trim();
+          const email = document.getElementById('email').value.trim();
+          const phone = document.getElementById('phone').value.trim();
+          const format = document.getElementById('session-format').value;
+          const focus = document.getElementById('focus-area').value;
+          const message = document.getElementById('message').value.trim();
+          const ontarioConfirm = document.getElementById('ontario-confirm').checked;
+
+          if (!name || !email || !message) {
+            showFeedback('Please complete your name, email address, and a brief message before submitting.', true);
+            return;
+          }
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showFeedback('Please enter a valid email address.', true);
+            return;
+          }
+
+          if (!ontarioConfirm) {
+            showFeedback('Please confirm that you are 18+ and currently reside in Ontario.', true);
+            return;
+          }
+
+          const subject = encodeURIComponent(`Consultation Inquiry — ${name} (${focus})`);
+          const bodyLines = [
+            `Name: ${name}`,
+            `Email: ${email}`,
+            phone ? `Phone: ${phone}` : null,
+            `Preferred Format: ${format}`,
+            `Area of Focus: ${focus}`,
+            '',
+            'Message & Availability:',
+            message
+          ].filter(Boolean).join('\n');
+
+          const mailtoUrl = `mailto:connorbtherapy@gmail.com?subject=${subject}&body=${encodeURIComponent(bodyLines)}`;
+
+          showFeedback(
+            `<strong>Thank you, ${name.replace(/</g, '&lt;')}.</strong> Your consultation email is ready. ` +
+            `Click <a href="${mailtoUrl}" class="underline font-semibold text-navy-700 hover:text-navy-900">here to open your email app</a> ` +
+            `if it didn’t launch automatically, or write directly to <strong>connorbtherapy@gmail.com</strong>.`
+          );
+
+          window.location.href = mailtoUrl;
+        });
+      }
+    });
+  </script>
+</body>
+</html>
